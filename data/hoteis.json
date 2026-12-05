@@ -7,7 +7,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/grinbergs-village-hotel-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.569008+00:00"
+    "coletado_em": "2026-12-05T02:44:27.339707+00:00"
   },
   {
     "nome": "Enjoy Olimpia Park Resort",
@@ -17,17 +17,17 @@
     "desconto_pct": 42.0,
     "link": "https://www.zarpo.com.br/hotel/enjoy-olimpia-park-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.569709+00:00"
+    "coletado_em": "2026-12-05T02:44:27.340655+00:00"
   },
   {
     "nome": "Wyndham Olímpia Royal Hotels",
     "localizacao": "",
-    "preco_por_noite": 489.0,
-    "preco_total": 489.0,
-    "desconto_pct": 35.0,
+    "preco_por_noite": 426.0,
+    "preco_total": 426.0,
+    "desconto_pct": 41.0,
     "link": "https://www.zarpo.com.br/hotel/wyndham-olimpia-royal-hotels.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.570325+00:00"
+    "coletado_em": "2026-12-05T02:44:27.341545+00:00"
   },
   {
     "nome": "Royal Tulip Holambra",
@@ -37,7 +37,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/royal-tulip-holambra.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.570871+00:00"
+    "coletado_em": "2026-12-05T02:44:27.342337+00:00"
   },
   {
     "nome": "Ilha de Toque Toque",
@@ -47,7 +47,7 @@
     "desconto_pct": 36.0,
     "link": "https://www.zarpo.com.br/hotel/ilha-de-toque-toque-eco-boutique-hotel-spa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.571404+00:00"
+    "coletado_em": "2026-12-05T02:44:27.343127+00:00"
   },
   {
     "nome": "Casa di Sirena Ilhabela",
@@ -57,7 +57,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/wyndham-ilhabela-casa-di-sirena.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.571940+00:00"
+    "coletado_em": "2026-12-05T02:44:27.343907+00:00"
   },
   {
     "nome": "Hot Beach Suites",
@@ -67,7 +67,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hot-beach-suites.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.572462+00:00"
+    "coletado_em": "2026-12-05T02:44:27.344663+00:00"
   },
   {
     "nome": "Hot Beach Resort",
@@ -77,7 +77,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hot-beach-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.572993+00:00"
+    "coletado_em": "2026-12-05T02:44:27.345436+00:00"
   },
   {
     "nome": "Vale das Águas Fazenda Resort",
@@ -87,7 +87,7 @@
     "desconto_pct": 48.0,
     "link": "https://www.zarpo.com.br/hotel/vale-das-aguas-fazenda-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.573527+00:00"
+    "coletado_em": "2026-12-05T02:44:27.346242+00:00"
   },
   {
     "nome": "Resort e Golfe Clube dos 500",
@@ -97,7 +97,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-resort-e-golfe-clube-dos-500-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.574052+00:00"
+    "coletado_em": "2026-12-05T02:44:27.347020+00:00"
   },
   {
     "nome": "Blue Tree Thermas de Lins",
@@ -107,7 +107,17 @@
     "desconto_pct": 34.0,
     "link": "https://www.zarpo.com.br/hotel/blue-tree-thermas-de-lins.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.574589+00:00"
+    "coletado_em": "2026-12-05T02:44:27.347799+00:00"
+  },
+  {
+    "nome": "Cyan Resort by Atlantica",
+    "localizacao": "",
+    "preco_por_noite": 1348.0,
+    "preco_total": 1348.0,
+    "desconto_pct": null,
+    "link": "https://www.zarpo.com.br/hotel/cyan-resort-by-atlantica.html",
+    "fonte": "zarpo",
+    "coletado_em": "2026-12-05T02:44:27.348564+00:00"
   },
   {
     "nome": "Bendito Cacao Family Resort",
@@ -117,17 +127,7 @@
     "desconto_pct": 5.0,
     "link": "https://www.zarpo.com.br/hotel/bendito-cacao-family-resort-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.575131+00:00"
-  },
-  {
-    "nome": "Cyan Resort by Atlantica",
-    "localizacao": "",
-    "preco_por_noite": 1715.0,
-    "preco_total": 1715.0,
-    "desconto_pct": null,
-    "link": "https://www.zarpo.com.br/hotel/cyan-resort-by-atlantica.html",
-    "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.575664+00:00"
+    "coletado_em": "2026-12-05T02:44:27.349435+00:00"
   },
   {
     "nome": "Japy Golf Resort",
@@ -137,7 +137,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/japy-golf-resort-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:40.576263+00:00"
+    "coletado_em": "2026-12-05T02:44:27.350261+00:00"
   },
   {
     "nome": "Bourbon Atibaia Resort",
@@ -147,7 +147,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/bourbon-atibaia-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.523020+00:00"
+    "coletado_em": "2026-12-05T02:44:38.209600+00:00"
   },
   {
     "nome": "Hotel Villa Rossa",
@@ -157,7 +157,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-villa-rossa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.523565+00:00"
+    "coletado_em": "2026-12-05T02:44:38.210376+00:00"
   },
   {
     "nome": "Tauá Resort Atibaia",
@@ -167,7 +167,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/taua-hotel-convention-atibaia.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.524088+00:00"
+    "coletado_em": "2026-12-05T02:44:38.211129+00:00"
   },
   {
     "nome": "Royal Palm Plaza Resort Campinas",
@@ -177,7 +177,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/royal-palm-plaza-resort-campinas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.524616+00:00"
+    "coletado_em": "2026-12-05T02:44:38.211973+00:00"
   },
   {
     "nome": "São Pedro Thermas Resort",
@@ -187,17 +187,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/enjoy-sao-pedro-thermas-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.525129+00:00"
+    "coletado_em": "2026-12-05T02:44:38.212706+00:00"
   },
   {
     "nome": "Mavsa Resort All-Inclusive",
     "localizacao": "",
-    "preco_por_noite": 2401.0,
-    "preco_total": 4801.0,
-    "desconto_pct": 33.0,
+    "preco_por_noite": 2371.0,
+    "preco_total": 4742.0,
+    "desconto_pct": 34.0,
     "link": "https://www.zarpo.com.br/hotel/mavsa-resort-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.525729+00:00"
+    "coletado_em": "2026-12-05T02:44:38.213505+00:00"
   },
   {
     "nome": "Hotel Fazenda Golden Park",
@@ -207,7 +207,7 @@
     "desconto_pct": 20.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-golden-park-campos-do-jordao.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.526251+00:00"
+    "coletado_em": "2026-12-05T02:44:38.214267+00:00"
   },
   {
     "nome": "Hotel JP Ribeirão Preto Resort & Convenções by Nacional Inn",
@@ -217,7 +217,7 @@
     "desconto_pct": 18.0,
     "link": "https://www.zarpo.com.br/hotel/royal-tulip-jp-ribeirao-preto.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.526813+00:00"
+    "coletado_em": "2026-12-05T02:44:38.215020+00:00"
   },
   {
     "nome": "Hotel Pirâmides Jarinu",
@@ -227,7 +227,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-piramides-jarinu.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.527331+00:00"
+    "coletado_em": "2026-12-05T02:44:38.215740+00:00"
   },
   {
     "nome": "Sun Valley by Atlantica",
@@ -237,7 +237,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/sun-valley-by-atlantica-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.527909+00:00"
+    "coletado_em": "2026-12-05T02:44:38.216487+00:00"
   },
   {
     "nome": "Enjoy Solar das Águas Resort",
@@ -247,7 +247,7 @@
     "desconto_pct": 42.0,
     "link": "https://www.zarpo.com.br/hotel/enjoy-solar-das-aguas-park-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.528514+00:00"
+    "coletado_em": "2026-12-05T02:44:38.217324+00:00"
   },
   {
     "nome": "Bourbon Santos Hotel",
@@ -257,7 +257,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/bourbon-santos-convention-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.529493+00:00"
+    "coletado_em": "2026-12-05T02:44:38.218116+00:00"
   },
   {
     "nome": "Hot Beach Celebration",
@@ -267,7 +267,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/celebration-resort-olimpia-by-hot-beach.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.530142+00:00"
+    "coletado_em": "2026-12-05T02:44:38.218858+00:00"
   },
   {
     "nome": "Villagio Embu Resort",
@@ -277,7 +277,7 @@
     "desconto_pct": 18.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-villagio-embu.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:32:51.530759+00:00"
+    "coletado_em": "2026-12-05T02:44:38.219657+00:00"
   },
   {
     "nome": "Itapura Eco Resort",
@@ -287,7 +287,7 @@
     "desconto_pct": 21.0,
     "link": "https://www.zarpo.com.br/hotel/eldorado-atibaia-eco-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.427294+00:00"
+    "coletado_em": "2026-12-05T02:44:49.439942+00:00"
   },
   {
     "nome": "Hilton Almenat Tapestry",
@@ -297,7 +297,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hilton-almenat-tapestry.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.427848+00:00"
+    "coletado_em": "2026-12-05T02:44:49.440741+00:00"
   },
   {
     "nome": "Hotel Fazenda Ararita",
@@ -307,7 +307,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-fazenda-ararita.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.428364+00:00"
+    "coletado_em": "2026-12-05T02:44:49.441532+00:00"
   },
   {
     "nome": "Fasano Boa Vista",
@@ -317,7 +317,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-boa-vista.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.428889+00:00"
+    "coletado_em": "2026-12-05T02:44:49.442335+00:00"
   },
   {
     "nome": "Green Village",
@@ -327,17 +327,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/green-village.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.429405+00:00"
+    "coletado_em": "2026-12-05T02:44:49.443123+00:00"
   },
   {
     "nome": "Castelo Nacional Inn",
     "localizacao": "",
-    "preco_por_noite": 190.0,
-    "preco_total": 190.0,
-    "desconto_pct": 20.0,
+    "preco_por_noite": 193.0,
+    "preco_total": 193.0,
+    "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-castelo-nacional-inn-campos-do-jordao.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.429936+00:00"
+    "coletado_em": "2026-12-05T02:44:49.443917+00:00"
   },
   {
     "nome": "Hotel Port Louis",
@@ -347,7 +347,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-port-louis.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.430452+00:00"
+    "coletado_em": "2026-12-05T02:44:49.444692+00:00"
   },
   {
     "nome": "Hotel Mercedes",
@@ -357,7 +357,7 @@
     "desconto_pct": 14.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-mercedes-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.430992+00:00"
+    "coletado_em": "2026-12-05T02:44:49.445477+00:00"
   },
   {
     "nome": "Grand Mercure São Paulo Ibirapuera",
@@ -367,7 +367,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/grand-mercure-sao-paulo-ibirapuera-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.431502+00:00"
+    "coletado_em": "2026-12-05T02:44:49.446256+00:00"
   },
   {
     "nome": "Carpe Diem Eco Resort Olímpia",
@@ -377,7 +377,7 @@
     "desconto_pct": 23.0,
     "link": "https://www.zarpo.com.br/hotel/carpe-diem-eco-resort-olimpia-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.432029+00:00"
+    "coletado_em": "2026-12-05T02:44:49.447156+00:00"
   },
   {
     "nome": "Pousada Alto da Boa Vista",
@@ -387,7 +387,7 @@
     "desconto_pct": 31.0,
     "link": "https://www.zarpo.com.br/hotel/pousada-alto-da-boa-vista-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.432556+00:00"
+    "coletado_em": "2026-12-05T02:44:49.447968+00:00"
   },
   {
     "nome": "Royal Palm Tower Anhanguera",
@@ -397,7 +397,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/royal-palm-tower-anhanguera-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.433081+00:00"
+    "coletado_em": "2026-12-05T02:44:49.448742+00:00"
   },
   {
     "nome": "Wanderlust Experience",
@@ -407,7 +407,7 @@
     "desconto_pct": 30.0,
     "link": "https://www.zarpo.com.br/hotel/wanderlust-experience-hotel-bw-signature-collection-by-liva-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.433616+00:00"
+    "coletado_em": "2026-12-05T02:44:49.449529+00:00"
   },
   {
     "nome": "Gran Paradiso by Livá",
@@ -417,7 +417,7 @@
     "desconto_pct": 30.0,
     "link": "https://www.zarpo.com.br/hotel/gran-paradiso-resort-campos-do-jordao-by-ventura-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:03.434138+00:00"
+    "coletado_em": "2026-12-05T02:44:49.450310+00:00"
   },
   {
     "nome": "Pousada Vila Pitanga",
@@ -427,7 +427,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-vila-pitanga.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.239056+00:00"
+    "coletado_em": "2026-12-05T02:45:10.182444+00:00"
   },
   {
     "nome": "Serena Búzios Hotel",
@@ -437,7 +437,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/serena-buzios-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.239635+00:00"
+    "coletado_em": "2026-12-05T02:45:10.183238+00:00"
   },
   {
     "nome": "Vila Galé Eco Resort de Angra",
@@ -447,7 +447,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-gale-angra-resort-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.240208+00:00"
+    "coletado_em": "2026-12-05T02:45:10.184027+00:00"
   },
   {
     "nome": "Windsor Marapendi",
@@ -457,7 +457,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/windsor-marapendi-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.240734+00:00"
+    "coletado_em": "2026-12-05T02:45:10.184796+00:00"
   },
   {
     "nome": "CDesign Hotel",
@@ -467,7 +467,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/cdesign-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.241237+00:00"
+    "coletado_em": "2026-12-05T02:45:10.185536+00:00"
   },
   {
     "nome": "Windsor Tower Hotel",
@@ -477,7 +477,7 @@
     "desconto_pct": 16.0,
     "link": "https://www.zarpo.com.br/hotel/windsor-tower-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.241759+00:00"
+    "coletado_em": "2026-12-05T02:45:10.186297+00:00"
   },
   {
     "nome": "Hotel Aretê Búzios",
@@ -487,7 +487,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-arete-buzios-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.242263+00:00"
+    "coletado_em": "2026-12-05T02:45:10.187057+00:00"
   },
   {
     "nome": "Santé Búzios by Livá",
@@ -497,7 +497,7 @@
     "desconto_pct": 30.0,
     "link": "https://www.zarpo.com.br/hotel/sante-buzios-by-liva-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.242785+00:00"
+    "coletado_em": "2026-12-05T02:45:10.187817+00:00"
   },
   {
     "nome": "Grand Mercure Rio De Janeiro Copacabana",
@@ -507,7 +507,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/grand-mercure-rio-de-janeiro-copacabana.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.243283+00:00"
+    "coletado_em": "2026-12-05T02:45:10.188557+00:00"
   },
   {
     "nome": "Hotel Solar do Império",
@@ -517,7 +517,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-solar-do-imperio-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.243840+00:00"
+    "coletado_em": "2026-12-05T02:45:10.189360+00:00"
   },
   {
     "nome": "Pedra da Laguna",
@@ -527,7 +527,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pedra-da-laguna-boutique-hotel-spa-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.244367+00:00"
+    "coletado_em": "2026-12-05T02:45:10.190172+00:00"
   },
   {
     "nome": "Sandi Hotel",
@@ -537,7 +537,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/sandi-hotel-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.244904+00:00"
+    "coletado_em": "2026-12-05T02:45:10.190966+00:00"
   },
   {
     "nome": "Hotel Fazenda Suíça Le Canton",
@@ -547,7 +547,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-fazenda-suica-le-canton.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.245406+00:00"
+    "coletado_em": "2026-12-05T02:45:10.191697+00:00"
   },
   {
     "nome": "Hotel Magique Le Canton",
@@ -557,7 +557,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-magique-le-canton.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:24.245910+00:00"
+    "coletado_em": "2026-12-05T02:45:10.192437+00:00"
   },
   {
     "nome": "Fasano Angra dos Reis",
@@ -567,7 +567,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-angra-dos-reis.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.158972+00:00"
+    "coletado_em": "2026-12-05T02:45:21.322604+00:00"
   },
   {
     "nome": "Fasano Rio de Janeiro",
@@ -577,7 +577,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-rio-de-janeiro.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.159509+00:00"
+    "coletado_em": "2026-12-05T02:45:21.323392+00:00"
   },
   {
     "nome": "Urikana Boutique Hotel",
@@ -587,7 +587,7 @@
     "desconto_pct": 54.0,
     "link": "https://www.zarpo.com.br/hotel/urikana-boutique-hotel-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.160042+00:00"
+    "coletado_em": "2026-12-05T02:45:21.324156+00:00"
   },
   {
     "nome": "Hilton Barra Rio de Janeiro",
@@ -597,7 +597,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hilton-barra-rio-de-janeiro.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.160548+00:00"
+    "coletado_em": "2026-12-05T02:45:21.324899+00:00"
   },
   {
     "nome": "Windsor Oceanico",
@@ -607,7 +607,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/windsor-oceanico-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.161069+00:00"
+    "coletado_em": "2026-12-05T02:45:21.325637+00:00"
   },
   {
     "nome": "Vila Galé Rio de Janeiro",
@@ -617,7 +617,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-gale-rio-de-janeiro.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.161638+00:00"
+    "coletado_em": "2026-12-05T02:45:21.326477+00:00"
   },
   {
     "nome": "Hilton Rio de Janeiro Copacabana",
@@ -627,7 +627,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hilton-rio-de-janeiro-copacabana.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.162137+00:00"
+    "coletado_em": "2026-12-05T02:45:21.327225+00:00"
   },
   {
     "nome": "Eco Resort Serra Imperial",
@@ -637,7 +637,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/eco-resort-serra-imperial-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.162636+00:00"
+    "coletado_em": "2026-12-05T02:45:21.327979+00:00"
   },
   {
     "nome": "Paradiso Corporate",
@@ -647,7 +647,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-paradiso-corporate-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.163133+00:00"
+    "coletado_em": "2026-12-05T02:45:21.328710+00:00"
   },
   {
     "nome": "Savoy Othon",
@@ -657,7 +657,7 @@
     "desconto_pct": 9.0,
     "link": "https://www.zarpo.com.br/hotel/savoy-othon.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.163641+00:00"
+    "coletado_em": "2026-12-05T02:45:21.329479+00:00"
   },
   {
     "nome": "Windsor Guanabara",
@@ -667,7 +667,7 @@
     "desconto_pct": 5.0,
     "link": "https://www.zarpo.com.br/hotel/windsor-guanabara-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.164138+00:00"
+    "coletado_em": "2026-12-05T02:45:21.330246+00:00"
   },
   {
     "nome": "Pousada Maria Maria",
@@ -677,7 +677,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-maria-maria.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.164639+00:00"
+    "coletado_em": "2026-12-05T02:45:21.330996+00:00"
   },
   {
     "nome": "Nacional inn Angra dos Reis",
@@ -687,7 +687,7 @@
     "desconto_pct": 29.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-nacional-inn-angra-dos-reis-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.165141+00:00"
+    "coletado_em": "2026-12-05T02:45:21.331730+00:00"
   },
   {
     "nome": "Atlântico Búzios",
@@ -697,7 +697,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-atlantico-buzios.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:35.165648+00:00"
+    "coletado_em": "2026-12-05T02:45:21.332485+00:00"
   },
   {
     "nome": "Pousada da Condessa",
@@ -707,7 +707,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-da-condessa-paraty-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:47.508102+00:00"
+    "coletado_em": "2026-12-05T02:45:32.433606+00:00"
   },
   {
     "nome": "Windsor Barra",
@@ -717,7 +717,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/windsor-barra-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:47.508697+00:00"
+    "coletado_em": "2026-12-05T02:45:32.434387+00:00"
   },
   {
     "nome": "Yoo2 Rio de Janeiro, Tapestry Collection by Hilton",
@@ -727,7 +727,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/yoo2-rio-de-janeiro-tapestry-collection-by-hilton-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:47.509220+00:00"
+    "coletado_em": "2026-12-05T02:45:32.435137+00:00"
   },
   {
     "nome": "Pousada Tankamana",
@@ -737,7 +737,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-tankamana-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:47.509742+00:00"
+    "coletado_em": "2026-12-05T02:45:32.435875+00:00"
   },
   {
     "nome": "Casa Turquesa Maison d´Hôtes",
@@ -747,7 +747,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/casa-turquesa-maison-d-hotes-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:33:47.510248+00:00"
+    "coletado_em": "2026-12-05T02:45:32.436596+00:00"
   },
   {
     "nome": "Vilage Inn Poços de Caldas",
@@ -757,7 +757,7 @@
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-vilage-inn-all-inclusive-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.421421+00:00"
+    "coletado_em": "2026-12-05T02:45:53.261616+00:00"
   },
   {
     "nome": "Golden Park Poços de Caldas",
@@ -767,17 +767,17 @@
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-golden-park-all-inclusive-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.421973+00:00"
+    "coletado_em": "2026-12-05T02:45:53.262441+00:00"
   },
   {
     "nome": "Cassino All-Inclusive Resort",
     "localizacao": "",
-    "preco_por_noite": 1363.0,
-    "preco_total": 1363.0,
+    "preco_por_noite": 1393.0,
+    "preco_total": 1393.0,
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/cassino-all-inclusive-resort-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.422483+00:00"
+    "coletado_em": "2026-12-05T02:45:53.263201+00:00"
   },
   {
     "nome": "Thermas Resort Poços de Caldas",
@@ -787,7 +787,7 @@
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/thermas-all-inclusive-resort-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.423012+00:00"
+    "coletado_em": "2026-12-05T02:45:53.263963+00:00"
   },
   {
     "nome": "Hotel Fazenda Vale da Mantiqueira",
@@ -797,17 +797,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-fazenda-vale-da-mantiqueira.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.423532+00:00"
+    "coletado_em": "2026-12-05T02:45:53.264685+00:00"
   },
   {
     "nome": "Pousada Cabanas no Mundo",
     "localizacao": "",
-    "preco_por_noite": 407.0,
-    "preco_total": 407.0,
+    "preco_por_noite": 402.0,
+    "preco_total": 804.0,
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/pousada-cabanas-no-mundo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.424116+00:00"
+    "coletado_em": "2026-12-05T02:45:53.265473+00:00"
   },
   {
     "nome": "Parque do Avestruz Eco Resort All-Inclusive",
@@ -817,7 +817,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/parque-do-avestruz-eco-resort-all-inclusive-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.424627+00:00"
+    "coletado_em": "2026-12-05T02:45:53.266219+00:00"
   },
   {
     "nome": "Resort Magnífico",
@@ -827,7 +827,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/resort-magnifico-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.425123+00:00"
+    "coletado_em": "2026-12-05T02:45:53.266955+00:00"
   },
   {
     "nome": "Pousada Cantinho das Estrelas",
@@ -837,7 +837,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-cantinho-das-estrelas-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.425624+00:00"
+    "coletado_em": "2026-12-05T02:45:53.267671+00:00"
   },
   {
     "nome": "Vila Galé Collection Ouro Preto",
@@ -847,7 +847,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-gale-collection-ouro-preto-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.426183+00:00"
+    "coletado_em": "2026-12-05T02:45:53.268409+00:00"
   },
   {
     "nome": "Hotel Serraverde",
@@ -857,7 +857,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-serraverde-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.426701+00:00"
+    "coletado_em": "2026-12-05T02:45:53.269151+00:00"
   },
   {
     "nome": "Hotel Fazenda Poços de Caldas",
@@ -867,7 +867,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/hotel-fazenda-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.427196+00:00"
+    "coletado_em": "2026-12-05T02:45:53.269891+00:00"
   },
   {
     "nome": "Tauá Resort Caeté",
@@ -877,7 +877,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/taua-resort-caete.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.427698+00:00"
+    "coletado_em": "2026-12-05T02:45:53.270616+00:00"
   },
   {
     "nome": "Vale Suíço Resort",
@@ -887,7 +887,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vale-suico-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:08.428228+00:00"
+    "coletado_em": "2026-12-05T02:45:53.271401+00:00"
   },
   {
     "nome": "Palace Hotel Poços de Caldas",
@@ -897,7 +897,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/palace-hotel-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.160860+00:00"
+    "coletado_em": "2026-12-05T02:46:04.529123+00:00"
   },
   {
     "nome": "Pousada Paço do Lavradio",
@@ -907,7 +907,7 @@
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/pousada-paco-do-lavradio-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.161412+00:00"
+    "coletado_em": "2026-12-05T02:46:04.529903+00:00"
   },
   {
     "nome": "Grande Hotel Termas de Araxá",
@@ -917,7 +917,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/grande-hotel-termas-de-araxa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.161946+00:00"
+    "coletado_em": "2026-12-05T02:46:04.530654+00:00"
   },
   {
     "nome": "Monreale Resort",
@@ -927,7 +927,7 @@
     "desconto_pct": 5.0,
     "link": "https://www.zarpo.com.br/hotel/monreale-resort-parque-aquatico-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.162456+00:00"
+    "coletado_em": "2026-12-05T02:46:04.531417+00:00"
   },
   {
     "nome": "VOA Hotel Caxambu",
@@ -937,7 +937,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/voa-hotel-caxambu.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.162972+00:00"
+    "coletado_em": "2026-12-05T02:46:04.532171+00:00"
   },
   {
     "nome": "Nacional Inn Araxá Previdência",
@@ -947,7 +947,7 @@
     "desconto_pct": 23.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-nacional-inn-araxa-previdencia-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.163483+00:00"
+    "coletado_em": "2026-12-05T02:46:04.532925+00:00"
   },
   {
     "nome": "Transamerica Aeroporto Lagoa Santa",
@@ -957,7 +957,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/ramada-aeroporto-hotel-lagoa-santa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.164005+00:00"
+    "coletado_em": "2026-12-05T02:46:04.533664+00:00"
   },
   {
     "nome": "Pousada Vila Craton",
@@ -967,17 +967,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-vila-craton-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.164504+00:00"
+    "coletado_em": "2026-12-05T02:46:04.534454+00:00"
   },
   {
     "nome": "Pousada Minas Gerais",
     "localizacao": "",
-    "preco_por_noite": 582.0,
-    "preco_total": 582.0,
+    "preco_por_noite": 562.0,
+    "preco_total": 562.0,
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-minas-gerais.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.165012+00:00"
+    "coletado_em": "2026-12-05T02:46:04.535226+00:00"
   },
   {
     "nome": "Fasano Belo Horizonte",
@@ -987,7 +987,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-belo-horizonte.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:19.165543+00:00"
+    "coletado_em": "2026-12-05T02:46:04.536032+00:00"
   },
   {
     "nome": "Palace Hotel Poços de Caldas",
@@ -997,7 +997,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/palace-hotel-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.918348+00:00"
+    "coletado_em": "2026-12-05T02:46:15.203571+00:00"
   },
   {
     "nome": "Pousada Paço do Lavradio",
@@ -1007,7 +1007,7 @@
     "desconto_pct": 19.0,
     "link": "https://www.zarpo.com.br/hotel/pousada-paco-do-lavradio-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.918897+00:00"
+    "coletado_em": "2026-12-05T02:46:15.204371+00:00"
   },
   {
     "nome": "Grande Hotel Termas de Araxá",
@@ -1017,7 +1017,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/grande-hotel-termas-de-araxa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.919420+00:00"
+    "coletado_em": "2026-12-05T02:46:15.205132+00:00"
   },
   {
     "nome": "Monreale Resort",
@@ -1027,7 +1027,7 @@
     "desconto_pct": 5.0,
     "link": "https://www.zarpo.com.br/hotel/monreale-resort-parque-aquatico-pocos-de-caldas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.919943+00:00"
+    "coletado_em": "2026-12-05T02:46:15.205903+00:00"
   },
   {
     "nome": "VOA Hotel Caxambu",
@@ -1037,7 +1037,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/voa-hotel-caxambu.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.920452+00:00"
+    "coletado_em": "2026-12-05T02:46:15.206643+00:00"
   },
   {
     "nome": "Nacional Inn Araxá Previdência",
@@ -1047,7 +1047,7 @@
     "desconto_pct": 23.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-nacional-inn-araxa-previdencia-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.920987+00:00"
+    "coletado_em": "2026-12-05T02:46:15.207396+00:00"
   },
   {
     "nome": "Transamerica Aeroporto Lagoa Santa",
@@ -1057,7 +1057,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/ramada-aeroporto-hotel-lagoa-santa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.921492+00:00"
+    "coletado_em": "2026-12-05T02:46:15.208164+00:00"
   },
   {
     "nome": "Pousada Vila Craton",
@@ -1067,17 +1067,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-vila-craton-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.921999+00:00"
+    "coletado_em": "2026-12-05T02:46:15.208951+00:00"
   },
   {
     "nome": "Pousada Minas Gerais",
     "localizacao": "",
-    "preco_por_noite": 582.0,
-    "preco_total": 582.0,
+    "preco_por_noite": 562.0,
+    "preco_total": 562.0,
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-minas-gerais.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.922497+00:00"
+    "coletado_em": "2026-12-05T02:46:15.209686+00:00"
   },
   {
     "nome": "Fasano Belo Horizonte",
@@ -1087,7 +1087,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-belo-horizonte.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:29.923042+00:00"
+    "coletado_em": "2026-12-05T02:46:15.210471+00:00"
   },
   {
     "nome": "Resort Tororomba",
@@ -1097,7 +1097,7 @@
     "desconto_pct": 41.0,
     "link": "https://www.zarpo.com.br/hotel/resort-tororomba-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.991020+00:00"
+    "coletado_em": "2026-12-05T02:46:36.198172+00:00"
   },
   {
     "nome": "Nauticomar All-Inclusive",
@@ -1107,7 +1107,7 @@
     "desconto_pct": 25.0,
     "link": "https://www.zarpo.com.br/hotel/nauticomar-resort-all-inclusive-beach-club.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.991555+00:00"
+    "coletado_em": "2026-12-05T02:46:36.198977+00:00"
   },
   {
     "nome": "Sauipe Mar Premium",
@@ -1117,7 +1117,7 @@
     "desconto_pct": 34.0,
     "link": "https://www.zarpo.com.br/hotel/sauipe-resorts-ala-mar-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.992149+00:00"
+    "coletado_em": "2026-12-05T02:46:36.199814+00:00"
   },
   {
     "nome": "Cana Brava All-Inclusive Resort",
@@ -1127,7 +1127,7 @@
     "desconto_pct": 11.0,
     "link": "https://www.zarpo.com.br/hotel/cana-brava-all-inclusive-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.992713+00:00"
+    "coletado_em": "2026-12-05T02:46:36.200589+00:00"
   },
   {
     "nome": "Grand Palladium Imbassaí",
@@ -1137,7 +1137,7 @@
     "desconto_pct": 9.0,
     "link": "https://www.zarpo.com.br/hotel/grand-palladium-imbassai-resort-spa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.993235+00:00"
+    "coletado_em": "2026-12-05T02:46:36.201395+00:00"
   },
   {
     "nome": "Sauipe Terra Resorts",
@@ -1147,17 +1147,17 @@
     "desconto_pct": 41.0,
     "link": "https://www.zarpo.com.br/hotel/sauipe-resorts-ala-terra-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.993818+00:00"
+    "coletado_em": "2026-12-05T02:46:36.202247+00:00"
   },
   {
     "nome": "Sauipe Brisa Grand Premium",
     "localizacao": "",
-    "preco_por_noite": 2083.0,
-    "preco_total": 2083.0,
-    "desconto_pct": 31.0,
+    "preco_por_noite": 2163.0,
+    "preco_total": 2163.0,
+    "desconto_pct": 35.0,
     "link": "https://www.zarpo.com.br/hotel/sauipe-grand-premium-brisa-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.994393+00:00"
+    "coletado_em": "2026-12-05T02:46:36.203063+00:00"
   },
   {
     "nome": "Tivoli EcoResort Praia do Forte",
@@ -1167,7 +1167,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/tivoli-ecoresort-praia-do-forte-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.994903+00:00"
+    "coletado_em": "2026-12-05T02:46:36.203809+00:00"
   },
   {
     "nome": "Txai Resort Itacaré",
@@ -1177,17 +1177,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/txai-resort-itacare-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.995405+00:00"
+    "coletado_em": "2026-12-05T02:46:36.204557+00:00"
   },
   {
     "nome": "Iberostar Waves Bahia",
     "localizacao": "",
-    "preco_por_noite": 1610.0,
-    "preco_total": 3220.0,
+    "preco_por_noite": 1588.0,
+    "preco_total": 3176.0,
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/iberostar-bahia.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.995948+00:00"
+    "coletado_em": "2026-12-05T02:46:36.205322+00:00"
   },
   {
     "nome": "Fasano Trancoso",
@@ -1197,7 +1197,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fasano-trancoso.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.996448+00:00"
+    "coletado_em": "2026-12-05T02:46:36.206080+00:00"
   },
   {
     "nome": "Iberostar Selection Praia do Forte",
@@ -1207,7 +1207,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/iberostar-selection-praia-do-forte.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.996992+00:00"
+    "coletado_em": "2026-12-05T02:46:36.206838+00:00"
   },
   {
     "nome": "Arraial d'Ajuda Eco Resort",
@@ -1217,7 +1217,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/arraial-dajuda-eco-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.997492+00:00"
+    "coletado_em": "2026-12-05T02:46:36.207589+00:00"
   },
   {
     "nome": "Vila Galé Marés",
@@ -1227,7 +1227,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-gale-mares-resort-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:34:50.998043+00:00"
+    "coletado_em": "2026-12-05T02:46:36.208351+00:00"
   },
   {
     "nome": "Transamerica Resort Comandatuba All-Inclusive",
@@ -1237,7 +1237,7 @@
     "desconto_pct": 12.0,
     "link": "https://www.zarpo.com.br/hotel/transamerica-resort-comandatuba-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.091351+00:00"
+    "coletado_em": "2026-12-05T02:46:47.325490+00:00"
   },
   {
     "nome": "Catussaba Resort",
@@ -1247,17 +1247,7 @@
     "desconto_pct": 30.0,
     "link": "https://www.zarpo.com.br/hotel/catussaba-resort-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.092396+00:00"
-  },
-  {
-    "nome": "Ecoporan Hotel Charme Spa & Eventos",
-    "localizacao": "",
-    "preco_por_noite": 520.0,
-    "preco_total": 520.0,
-    "desconto_pct": 20.0,
-    "link": "https://www.zarpo.com.br/hotel/ecoporan-hotel-charme-spa-eventos-zarpo.html",
-    "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.092933+00:00"
+    "coletado_em": "2026-12-05T02:46:47.326281+00:00"
   },
   {
     "nome": "Patachocas",
@@ -1267,7 +1257,7 @@
     "desconto_pct": 15.0,
     "link": "https://www.zarpo.com.br/hotel/patachocas.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.093512+00:00"
+    "coletado_em": "2026-12-05T02:46:47.327100+00:00"
   },
   {
     "nome": "Vila Galé Salvador",
@@ -1277,7 +1267,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-gale-salvador-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.094089+00:00"
+    "coletado_em": "2026-12-05T02:46:47.327846+00:00"
+  },
+  {
+    "nome": "Ecoporan Hotel Charme Spa & Eventos",
+    "localizacao": "",
+    "preco_por_noite": 608.0,
+    "preco_total": 608.0,
+    "desconto_pct": 12.0,
+    "link": "https://www.zarpo.com.br/hotel/ecoporan-hotel-charme-spa-eventos-zarpo.html",
+    "fonte": "zarpo",
+    "coletado_em": "2026-12-05T02:46:47.328587+00:00"
   },
   {
     "nome": "Villa dos Corais Pousada",
@@ -1287,7 +1287,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/villa-dos-corais-pousada.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.094595+00:00"
+    "coletado_em": "2026-12-05T02:46:47.329443+00:00"
   },
   {
     "nome": "Saint Tropez Praia Hotel",
@@ -1297,7 +1297,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/saint-tropez-praia-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.095091+00:00"
+    "coletado_em": "2026-12-05T02:46:47.330577+00:00"
   },
   {
     "nome": "Coroa Vermelha Beach All-Inclusive",
@@ -1307,7 +1307,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/hotel-coroa-vermelha-beach-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.095607+00:00"
+    "coletado_em": "2026-12-05T02:46:47.331385+00:00"
   },
   {
     "nome": "Resort La Torre - All-Inclusive",
@@ -1317,7 +1317,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/resort-la-torre-all-inclusive.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.096104+00:00"
+    "coletado_em": "2026-12-05T02:46:47.332140+00:00"
   },
   {
     "nome": "Pousada Tropical",
@@ -1327,7 +1327,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-tropical.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.096614+00:00"
+    "coletado_em": "2026-12-05T02:46:47.332883+00:00"
   },
   {
     "nome": "Céu e Mar de Taipu",
@@ -1337,7 +1337,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/ceu-e-mar-de-taipu-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.097113+00:00"
+    "coletado_em": "2026-12-05T02:46:47.333614+00:00"
   },
   {
     "nome": "Pousada Praia Bela",
@@ -1347,7 +1347,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-praia-bela-ilheus-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.097619+00:00"
+    "coletado_em": "2026-12-05T02:46:47.334360+00:00"
   },
   {
     "nome": "Fiesta Bahia Hotel",
@@ -1357,7 +1357,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/fiesta-bahia-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.098115+00:00"
+    "coletado_em": "2026-12-05T02:46:47.335106+00:00"
   },
   {
     "nome": "Pousada do Mar",
@@ -1367,7 +1367,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-do-mar-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:02.098614+00:00"
+    "coletado_em": "2026-12-05T02:46:47.335845+00:00"
   },
   {
     "nome": "Terra Boa Hotel Boutique",
@@ -1377,7 +1377,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/terra-boa-hotel-boutique-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.965877+00:00"
+    "coletado_em": "2026-12-05T02:46:58.234039+00:00"
   },
   {
     "nome": "Porto Calem Praia Hotel",
@@ -1387,7 +1387,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/porto-calem-praia-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.966414+00:00"
+    "coletado_em": "2026-12-05T02:46:58.234803+00:00"
   },
   {
     "nome": "Jardim Atlântico Beach Resort",
@@ -1397,7 +1397,7 @@
     "desconto_pct": 10.0,
     "link": "https://www.zarpo.com.br/hotel/jardim-atlantico-beach-resort.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.966944+00:00"
+    "coletado_em": "2026-12-05T02:46:58.235552+00:00"
   },
   {
     "nome": "Village Paraíso Tropical",
@@ -1407,7 +1407,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/village-paraiso-tropical-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.967516+00:00"
+    "coletado_em": "2026-12-05T02:46:58.236309+00:00"
   },
   {
     "nome": "Gran Hotel Stella Maris",
@@ -1417,7 +1417,7 @@
     "desconto_pct": 33.0,
     "link": "https://www.zarpo.com.br/hotel/gran-hotel-stella-maris-urban-resort-conventions.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.968035+00:00"
+    "coletado_em": "2026-12-05T02:46:58.237068+00:00"
   },
   {
     "nome": "Pousada Villa Maeva Itacimirim",
@@ -1427,7 +1427,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-villa-maeva-itacimirim.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.968570+00:00"
+    "coletado_em": "2026-12-05T02:46:58.237815+00:00"
   },
   {
     "nome": "Resende Imperial Hotel & SPA",
@@ -1437,7 +1437,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/resende-imperial-hotel-spa-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.969079+00:00"
+    "coletado_em": "2026-12-05T02:46:58.238559+00:00"
   },
   {
     "nome": "Hotel da Bahia by Wish",
@@ -1447,7 +1447,7 @@
     "desconto_pct": 24.0,
     "link": "https://www.zarpo.com.br/hotel/wish-hotel-da-bahia.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.969587+00:00"
+    "coletado_em": "2026-12-05T02:46:58.239321+00:00"
   },
   {
     "nome": "Hotel Pousada Natureza",
@@ -1457,7 +1457,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-natureza-morro-de-sao-paulo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.970077+00:00"
+    "coletado_em": "2026-12-05T02:46:58.240070+00:00"
   },
   {
     "nome": "Aldeia do Mar Sensorial Hotel",
@@ -1467,17 +1467,17 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/aldeia-do-mar-hotel.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.970569+00:00"
+    "coletado_em": "2026-12-05T02:46:58.240814+00:00"
   },
   {
     "nome": "Moã Charme Hotel",
     "localizacao": "",
-    "preco_por_noite": 672.0,
-    "preco_total": 672.0,
+    "preco_por_noite": 637.0,
+    "preco_total": 637.0,
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/moa-charme-hotel-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.971072+00:00"
+    "coletado_em": "2026-12-05T02:46:58.241547+00:00"
   },
   {
     "nome": "Vila Angatu Eco Resort & SPA",
@@ -1487,7 +1487,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-angatu-eco-resort-spa.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.971638+00:00"
+    "coletado_em": "2026-12-05T02:46:58.242300+00:00"
   },
   {
     "nome": "Vila dos Orixás Boutique Hotel",
@@ -1497,7 +1497,7 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/vila-dos-orixas-boutique-hotel-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.972177+00:00"
+    "coletado_em": "2026-12-05T02:46:58.243114+00:00"
   },
   {
     "nome": "Pousada Vira Canoa",
@@ -1507,6 +1507,6 @@
     "desconto_pct": null,
     "link": "https://www.zarpo.com.br/hotel/pousada-vira-canoa-zarpo.html",
     "fonte": "zarpo",
-    "coletado_em": "2026-12-04T19:35:12.972683+00:00"
+    "coletado_em": "2026-12-05T02:46:58.243861+00:00"
   }
 ]
